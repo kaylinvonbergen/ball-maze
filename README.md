@@ -7,9 +7,7 @@ The player guides a ball through layered obstacles using device motion and reach
 
 ## AI Usage Disclosure
 
-AI tools were used during development in a limited and supportive role.
-
-AI was used to help build the basic UI structure of the app (such as background layout, color setup, and general Compose scaffolding). I also used AI to better understand how to implement collision handling and how to structure a game loop using `withFrameNanos`.
+AI tools were used during development. AI was used to help build the basic UI structure of the app (such as background layout, color setup, and general Compose scaffolding). I also used AI to better understand how to implement collision handling and how to structure a game loop using `withFrameNanos`.
 
 Overall, AI was most helpful for:
 - Explaining new concepts (e.g., frame-based loops, collision detection)
@@ -21,4 +19,3 @@ AI was less helpful for:
 - Debugging layout-specific issues
 - Making design decisions or aligning everything cleanly across components
 
-All final logic, adjustments, and debugging decisions were reviewed, understood, and implemented by me.
